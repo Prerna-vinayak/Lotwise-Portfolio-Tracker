@@ -1,0 +1,213 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.app {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    min-height: 100vh;
+}
+
+nav {
+    background: linear-gradient(135deg, #0b79d0 0%, #095a9d 100%);
+    color: white;
+    padding: 24px 16px;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+    height: 100vh;
+    position: sticky;
+    top: 0;
+}
+
+nav h1 {
+    margin: 0 0 32px 0;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 16px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    margin: 8px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 12px 16px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateX(4px);
+}
+
+nav a.active {
+    background: rgba(255, 255, 255, 0.3);
+    font-weight: bold;
+}
+
+main {
+    padding: 24px
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%
+}
+
+td,
+th {
+    border: 1px solid #ddd;
+    padding: 8px
+}
+
+/* Trade Input Form Styles */
+.trade-input {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.trade-input h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.trade-input form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.trade-input label {
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.trade-input input,
+.trade-input select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.trade-input input:focus,
+.trade-input select:focus {
+    outline: none;
+    border-color: #0b79d0;
+    box-shadow: 0 0 5px rgba(11, 121, 208, 0.3);
+}
+
+.trade-input button {
+    padding: 12px;
+    background: #0b79d0;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.trade-input button:hover {
+    background: #095a9d;
+}
+
+.trade-input .msg {
+    text-align: center;
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.trade-input .msg {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+/* Positions and P&L Styles */
+.positions,
+.pnl {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.position-card,
+.pnl-card {
+    background: #f9f9f9;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.position-card h3,
+.pnl-card h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.position-summary,
+.pnl-summary {
+    margin: 10px 0;
+}
+
+.position-summary p,
+.pnl-summary p {
+    margin: 5px 0;
+}
+
+.lots-table,
+.details-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.lots-table th,
+.lots-table td,
+.details-table th,
+.details-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.lots-table th,
+.details-table th {
+    background: #f0f0f0;
+    font-weight: bold;
+}
+
+.profit {
+    color: green;
+    font-weight: bold;
+}
+
+.loss {
+    color: red;
+    font-weight: bold;
+}
